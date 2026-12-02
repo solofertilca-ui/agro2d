@@ -65,6 +65,7 @@ Ver `marca/exercicio-palavras-logo.png`.
   sem depender de fonte externa, funciona offline), com o **acento do "á" virando folha** `#9ccc5a`.
   Texto oculto para leitores de tela mantém o nome acessível.
 - Emojis da marca removidos (🌽 do cabeçalho, 🌽🍉🐑 das boas-vindas).
+- O "2D" do logotipo é o **monograma do ícone** (2 sobreposto ao D, barras no miolo), na altura das maiúsculas da Poppins.
 - Convivem a folha (logotipo) e as barras (ícone): escolha do usuário.
 
 ## Decisões em aberto
