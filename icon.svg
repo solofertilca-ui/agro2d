@@ -1,7 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#2e5e2a"/>
-  <path d="M256 96c-40 60-60 120-60 180s20 110 60 140c40-30 60-80 60-140S296 156 256 96z" fill="#f2c94c"/>
-  <path d="M256 140v270" stroke="#c9a227" stroke-width="10"/>
-  <path d="M196 300c-50-10-90-50-100-110 60 0 100 40 110 90M316 300c50-10 90-50 100-110-60 0-100 40-110 90" fill="#7bc26b"/>
-  <text x="256" y="480" font-family="Arial,sans-serif" font-size="64" font-weight="bold" fill="#fff" text-anchor="middle">2D</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="192" fill="#2e5e2a"/>
+  <g transform="translate(512 512) scale(0.59) translate(-592.5 -477.5)">
+    <!-- D com miolo e barras crescentes -->
+    <g transform="translate(35 0)" fill="#f1ebdf">
+      <path fill-rule="evenodd" d="M515 95H720A380 382.5 0 0 1 720 860H515Z M650 250H720A240 237.5 0 0 1 720 725H650Z"/>
+      <rect x="668" y="585" width="74" height="175" rx="12"/>
+      <rect x="762" y="470" width="74" height="290" rx="12"/>
+      <rect x="856" y="360" width="74" height="400" rx="12"/>
+    </g>
+    <!-- folga entre o 2 e o D -->
+    <path fill="none" stroke="#2e5e2a" stroke-width="40" stroke-linecap="round" d="M310 95C455 95 565 200 565 330C565 410 530 470 470 540L300 725"/>
+    <!-- 2 -->
+    <path fill="#f1ebdf" d="M50 378C50 210 170 95 310 95C455 95 565 200 565 330C565 410 530 470 470 540L300 725H600V860H50V735L350 445C385 405 400 375 400 335C400 288 360 250 305 250C250 250 210 295 210 378Z"/>
+  </g>
 </svg>
