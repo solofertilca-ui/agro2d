@@ -60,9 +60,16 @@ Ver `marca/exercicio-palavras-logo.png`.
 - **Margem** — "M" vira gráfico de linha subindo. *Funciona; o pico fino precisa de ajuste.*
 - **Custos** — "s" vira "$". *Clichê; evitar.*
 
+## Logotipo no app (desde dez/2026)
+- Cabeçalho: "Agropecuária 2D" em **Poppins SemiBold convertida em contorno** (SVG inline no `index.html`,
+  sem depender de fonte externa, funciona offline), com o **acento do "á" virando folha** `#9ccc5a`.
+  Texto oculto para leitores de tela mantém o nome acessível.
+- Emojis da marca removidos (🌽 do cabeçalho, 🌽🍉🐑 das boas-vindas).
+- Convivem a folha (logotipo) e as barras (ícone): escolha do usuário.
+
 ## Decisões em aberto
-- Tipografia oficial não definida (os exercícios usam Poppins SemiBold só como teste).
-- O cabeçalho do app ainda mostra o emoji 🌽, não a marca 2D.
+- Poppins SemiBold é a fonte do logotipo; o restante da interface segue com a fonte do sistema.
+- Os emojis funcionais da interface (abas, botões, avisos) continuam.
 
 ## Regra de processo
 Mostrar opções e **esperar a escolha do usuário** antes de aplicar qualquer mudança visual no app.
